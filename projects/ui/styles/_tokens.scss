@@ -1,0 +1,11 @@
+/* ==========================================================================
+   Design tokens
+   Exposed as CSS custom properties so they cascade across every microfrontend
+   at runtime — a remote can use `var(--sidebar-width)` without importing
+   anything, because it renders inside the host's document.
+   ========================================================================== */
+
+:root {
+  --sidebar-width: 250px;
+  --color-primary: #ff0000;
+}

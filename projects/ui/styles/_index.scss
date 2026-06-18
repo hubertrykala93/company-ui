@@ -1,0 +1,18 @@
+/* ==========================================================================
+   @company/ui — global styles entry point
+   Single source of truth for the styles shared across every microfrontend.
+
+   Load this ONCE, from the host (shell) — see shell/src/styles.scss.
+   Remotes must NOT re-import it: they render inside the host's document and
+   inherit these styles at runtime. Importing it per-remote would duplicate and
+   conflict the global rules in every bundle.
+
+   Usage (with `../company-ui/dist/ui` on the Sass load path):
+     @use 'styles' as *;
+   ========================================================================== */
+
+@forward 'reset';
+@forward 'tokens';
+@forward 'base';
+@forward 'utilities';
+@forward 'typography';
